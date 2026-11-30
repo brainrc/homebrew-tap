@@ -5,8 +5,8 @@ class Brainrc < Formula
 
   desc "Sync skills, agents, rules and guard hooks into AI coding tools"
   homepage "https://github.com/brainrc/brainrc"
-  url "https://files.pythonhosted.org/packages/5d/76/3f3e0b7c663e8a3be356548f744e92f6b3458bdd62f7697f556fa792cc00/brainrc-0.8.43.tar.gz"
-  sha256 "9ac81aa0048f28703c4285d6c0ec7e0a70ec74d5104bcdfff49dc8a0ada1c9af"
+  url "https://files.pythonhosted.org/packages/2c/fb/a25055df673cce2a49c15265ccf925bcc05f1181a886d61f826445ce8668/brainrc-0.8.44.tar.gz"
+  sha256 "a6fc3b57e9d006fb8612bf204d7fd1dcf6062fa687918c235fc68a0463d29387"
   license "MIT"
 
   depends_on "python@3.13"
